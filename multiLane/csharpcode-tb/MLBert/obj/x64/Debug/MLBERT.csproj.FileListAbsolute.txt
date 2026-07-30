@@ -1,0 +1,14 @@
+C:\Multilane\GIT\thunderapi-v1.7.4-20251121\csharpcode-tb\MLBert\bin\x64\Debug\NET-BertAcquisitionLibrary.exe.config
+C:\Multilane\GIT\thunderapi-v1.7.4-20251121\csharpcode-tb\MLBert\bin\x64\Debug\NET-BertAcquisitionLibrary.exe
+C:\Multilane\GIT\thunderapi-v1.7.4-20251121\csharpcode-tb\MLBert\bin\x64\Debug\NET-BertAcquisitionLibrary.pdb
+C:\Multilane\GIT\thunderapi-v1.7.4-20251121\csharpcode-tb\MLBert\obj\x64\Debug\MLBERT.csproj.AssemblyReference.cache
+C:\Multilane\GIT\thunderapi-v1.7.4-20251121\csharpcode-tb\MLBert\obj\x64\Debug\MLBERT.csproj.CoreCompileInputs.cache
+C:\Multilane\GIT\thunderapi-v1.7.4-20251121\csharpcode-tb\MLBert\obj\x64\Debug\NET-BertAcquisitionLibrary.exe
+C:\Multilane\GIT\thunderapi-v1.7.4-20251121\csharpcode-tb\MLBert\obj\x64\Debug\NET-BertAcquisitionLibrary.pdb
+C:\Multilane\GIT\thunderapi-v1.7.4-20260109\csharpcode-tb\MLBert\obj\x64\Debug\MLBERT.csproj.AssemblyReference.cache
+C:\Multilane\GIT\thunderapi-v1.7.4-20260109\csharpcode-tb\MLBert\obj\x64\Debug\MLBERT.csproj.CoreCompileInputs.cache
+C:\Multilane\GIT\thunderapi-v1.7.4-20260109\csharpcode-tb\MLBert\obj\x64\Debug\NET-BertAcquisitionLibrary.exe
+C:\Multilane\GIT\thunderapi-v1.7.4-20260109\csharpcode-tb\MLBert\obj\x64\Debug\NET-BertAcquisitionLibrary.pdb
+C:\Multilane\GIT\thunderapi-v1.7.4-20260109\csharpcode-tb\MLBert\bin\x64\Debug\NET-BertAcquisitionLibrary.exe.config
+C:\Multilane\GIT\thunderapi-v1.7.4-20260109\csharpcode-tb\MLBert\bin\x64\Debug\NET-BertAcquisitionLibrary.exe
+C:\Multilane\GIT\thunderapi-v1.7.4-20260109\csharpcode-tb\MLBert\bin\x64\Debug\NET-BertAcquisitionLibrary.pdb
